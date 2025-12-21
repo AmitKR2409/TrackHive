@@ -1,4 +1,4 @@
-# 🐝 TrackHive
+# TrackHive
 
 **TrackHive** is a clean and efficient web-based Project, Team, and Task Management system designed to help users organize work, collaborate with teams, and keep track of ongoing activities with ease.
 
@@ -6,7 +6,7 @@ This project provides a modern dashboard, a simple workflow, and essential tools
 
 ---
 
-## 🚀 Overview
+## Overview
 
 TrackHive focuses on helping individuals and teams manage their daily work.  
 It brings together all essential components of project management:
@@ -21,34 +21,34 @@ Everything is displayed in a clean and intuitive interface.
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 📁 Project Management
+### Project Management
 - Create and manage projects  
 - Add details, tags, and metadata  
 - View all tasks under a project  
 
-### 👥 Team Management
+### Team Management
 - Create teams  
 - Add or remove members  
 - Assign tasks to team members  
 
-### ✅ Task Management
+### Task Management
 - Create tasks with priority, status, and deadlines  
 - Connect tasks to projects  
 - View recently added tasks and updates  
 
-### 🔔 Notification Panel
+### Notification Panel
 - View user-specific notifications  
 - Alerts for newly assigned tasks  
 - Activity reminders  
 
-### 👤 User Module
+### User Module
 - Login / Logout / Authentication  
 - Profile view  
 - Change password  
 
-### 📊 Dashboard
+### Dashboard
 - Latest members  
 - Recently added tasks  
 - Activity cards  
@@ -56,7 +56,7 @@ Everything is displayed in a clean and intuitive interface.
 
 ---
 
-## 🎯 Purpose of the Project
+## Purpose of the Project
 
 TrackHive was built with the goal of providing:
 
@@ -69,7 +69,7 @@ This project is ideal for learning, portfolio building, or small team usage.
 
 ---
 
-## 🏗️ How It Works (High-Level)
+## How It Works (High-Level)
 
 1. Users register and log in.  
 2. Users create projects and teams.  
@@ -79,7 +79,7 @@ This project is ideal for learning, portfolio building, or small team usage.
 
 ---
 
-## 💡 Why TrackHive?
+## Why TrackHive?
 
 - Clean & modern UI  
 - Simple workflow  
@@ -90,6 +90,6 @@ This project is ideal for learning, portfolio building, or small team usage.
 
 ---
 
-## 📌 Conclusion
+## Conclusion
 
 TrackHive is a well-structured, user-friendly project management system built for real-life collaboration scenarios. It balances simplicity with powerful functionality, making it a perfect addition to any developer's portfolio.
